@@ -1,0 +1,20 @@
+{
+  "kind": "update",
+  "product": "ALIEF_ELECTRICPRO",
+  "version": "1.3.2",
+  "date": "2026-11-30",
+  "file": "ALIEF_ELECTRICPRO_Setup_1.3.2.exe",
+  "size": 66426716,
+  "sha256": "246748e6fc08acd948c5efa9195e02d5ae8802b53c44e77a4fca298761bfd7f5",
+  "notes": [
+    "Kop laporan dapat diganti per proyek: nama perusahaan, bidang usaha, alamat 3 baris dan logo sendiri (PNG, JPG, BMP, GIF, TIFF, WEBP, SVG) - tidak harus logo Alief",
+    "Semua laporan (PDF, Word, Excel) dan kop gambar SLD / MSB / ESB mengikuti nama perusahaan dan logo yang diatur",
+    "Gambar cover laporan dapat dipilih dari file sendiri (isi penuh atau tampil utuh)",
+    "Laporan Word: halaman 2 berisi ulangan cover tidak muncul lagi",
+    "Kop dapat disimpan sebagai bawaan untuk proyek baru"
+  ],
+  "min_version": "",
+  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.3.2/ALIEF_ELECTRICPRO_Setup_1.3.2.exe",
+  "issuer": "PT. Alief Energy Utama",
+  "signature": "Yhay7BCDvpZmg2VR2F7yyqnZjS3uwel+FQqbCTdsnlZCRN5CQDzakkUVLrgwtkYZAOy/LIyQv5/li99vY2/uCQ=="
+}
