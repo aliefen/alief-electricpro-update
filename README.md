@@ -10,4 +10,4 @@ Berkas update otomatis **ALIEF ELECTRIC PRO** (PT. Alief Energy Utama).
 Program yang sudah terpasang memeriksa berkas ini saat dibuka. Installer hanya dipasang bila tanda tangan,
 ukuran dan SHA-256 cocok. Lisensi komputer tetap berlaku setelah update; tanpa lisensi program berjalan sebagai DEMO.
 
-Versi terbaru: **1.3.2** (30 November 2026)
+Versi terbaru: **1.4.0** (23 Desember 2026)
