@@ -1,19 +1,17 @@
 {
   "kind": "update",
   "product": "ALIEF_ELECTRICPRO",
-  "version": "1.4.0",
-  "date": "2026-12-23",
-  "file": "ALIEF_ELECTRICPRO_Setup_1.4.0.exe",
-  "size": 69072453,
-  "sha256": "f16b3240f693a20d199983f4f85d5405102b75606f470e5434cf89d8288ac70a",
+  "version": "1.4.1",
+  "date": "2026-12-24",
+  "file": "ALIEF_ELECTRICPRO_Setup_1.4.1.exe",
+  "size": 69651111,
+  "sha256": "b58ca27aeb0792325be4d5df3a91ef8eab186c01e24b783a0a271ef31cc5787d",
   "notes": [
-    "Halaman baru Koordinasi Proteksi: studi selektivitas breaker, setting generator dan feeder, kurva waktu-arus",
-    "Bus-tie: pembagian busbar utama, rating, setting dan gambar DXF",
-    "Laporan studi koordinasi dalam PDF dan Word",
-    "Pertanyaan simpan muncul juga untuk perubahan yang sudah dihitung"
+    "Tanda naik/turun pada kolom angka dihapus; roda mouse tidak lagi mengubah angka atau pilihan",
+    "Urutan menu: 7 Koordinasi Proteksi, 8 Gambar DXF, 9 Laporan & Ekspor"
   ],
   "min_version": "",
-  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.4.0/ALIEF_ELECTRICPRO_Setup_1.4.0.exe",
+  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.4.1/ALIEF_ELECTRICPRO_Setup_1.4.1.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "aw5gcE0IK9fmjsmlv47ULOpjb1jY0EJAaJkd92gZbNQ4xLT8+OneC2p48v2Oqrjoe6YBA9QKklG5/A3jd8bZAg=="
+  "signature": "ixJXzgmwZ3iUFB95eIEkaWVLWbUtuSc6TfzGPiA7BUFqu6sJeeJffuXVOmYH2piKMd4dzyy3nhDRk3t00dIMDQ=="
 }
