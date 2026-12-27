@@ -1,17 +1,19 @@
 {
   "kind": "update",
   "product": "ALIEF_ELECTRICPRO",
-  "version": "1.4.1",
-  "date": "2026-12-24",
-  "file": "ALIEF_ELECTRICPRO_Setup_1.4.1.exe",
-  "size": 69651111,
-  "sha256": "b58ca27aeb0792325be4d5df3a91ef8eab186c01e24b783a0a271ef31cc5787d",
+  "version": "1.5.0",
+  "date": "2026-12-27",
+  "file": "ALIEF_ELECTRICPRO_Setup_1.5.0.exe",
+  "size": 70893208,
+  "sha256": "60d5bda80c19c0c772f15c46effce01375e8bcbec3eab4318fca669e3b70b7c2",
   "notes": [
-    "Tanda naik/turun pada kolom angka dihapus; roda mouse tidak lagi mengubah angka atau pilihan",
-    "Urutan menu: 7 Koordinasi Proteksi, 8 Gambar DXF, 9 Laporan & Ekspor"
+    "Lighting Arrangement: unggah GA (DXF), hitungan lampu dan sirkuit, gambar DXF dan laporan",
+    "Material Take-Off kelistrikan dan MTO MSB / ESB (Excel), alat navigasi dengan 3 maker",
+    "Semua gambar dirapikan; laporan PDF dan Word dengan warna lebih cerah dan huruf baru",
+    "Menu: 8 Lighting Arrangement, 9 Material Take-Off, 10 Gambar DXF, 11 Laporan & Ekspor"
   ],
   "min_version": "",
-  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.4.1/ALIEF_ELECTRICPRO_Setup_1.4.1.exe",
+  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.5.0/ALIEF_ELECTRICPRO_Setup_1.5.0.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "ixJXzgmwZ3iUFB95eIEkaWVLWbUtuSc6TfzGPiA7BUFqu6sJeeJffuXVOmYH2piKMd4dzyy3nhDRk3t00dIMDQ=="
+  "signature": "J2DS1vyceu/PoYp+neran55VSlNgpelv2PvJ3TUXMkSDpxiRMd7UCWJenra2zscFORI59exIvaKsBLJE26IQAw=="
 }
