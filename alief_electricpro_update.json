@@ -1,19 +1,20 @@
 {
   "kind": "update",
   "product": "ALIEF_ELECTRICPRO",
-  "version": "1.5.0",
-  "date": "2026-12-27",
-  "file": "ALIEF_ELECTRICPRO_Setup_1.5.0.exe",
-  "size": 70893208,
-  "sha256": "60d5bda80c19c0c772f15c46effce01375e8bcbec3eab4318fca669e3b70b7c2",
+  "version": "1.6.0",
+  "date": "2026-12-28",
+  "file": "ALIEF_ELECTRICPRO_Setup_1.6.0.exe",
+  "size": 72969474,
+  "sha256": "0308da2614241ffb32e82bddc7ce224bbd745f5e0868a52635707cf3322820a8",
   "notes": [
-    "Lighting Arrangement: unggah GA (DXF), hitungan lampu dan sirkuit, gambar DXF dan laporan",
-    "Material Take-Off kelistrikan dan MTO MSB / ESB (Excel), alat navigasi dengan 3 maker",
-    "Semua gambar dirapikan; laporan PDF dan Word dengan warna lebih cerah dan huruf baru",
-    "Menu: 8 Lighting Arrangement, 9 Material Take-Off, 10 Gambar DXF, 11 Laporan & Ekspor"
+    "Lighting Arrangement format gambar class: LIST OF SYMBOL, denah + wiring diagram tiap geladak, dasar pasal rules",
+    "Halaman baru 9 Navigation Light: daftar lampu COLREG 1972, pemeriksaan Annex I, gambar A2 dan laporan",
+    "Tampilan program baru: warna cerah, huruf Inter, layar kerja lebih luas",
+    "Laporan lebih cerah dan rapi, dengan tabel pasal rules yang dipakai",
+    "Menu: 9 Navigation Light, 10 Material Take-Off, 11 Gambar DXF, 12 Laporan & Ekspor"
   ],
   "min_version": "",
-  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.5.0/ALIEF_ELECTRICPRO_Setup_1.5.0.exe",
+  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.6.0/ALIEF_ELECTRICPRO_Setup_1.6.0.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "J2DS1vyceu/PoYp+neran55VSlNgpelv2PvJ3TUXMkSDpxiRMd7UCWJenra2zscFORI59exIvaKsBLJE26IQAw=="
+  "signature": "oKXGzx4/3FBCeg+ILHb8pHvqIMVFKrTzOp3SkK6XDibqM2wK4SxgVFhqfNYSLqm4EqF8KawOpkKi7ToWI+0JCw=="
 }
