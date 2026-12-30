@@ -1,20 +1,21 @@
 {
   "kind": "update",
   "product": "ALIEF_ELECTRICPRO",
-  "version": "1.6.0",
-  "date": "2026-12-28",
-  "file": "ALIEF_ELECTRICPRO_Setup_1.6.0.exe",
-  "size": 72969474,
-  "sha256": "0308da2614241ffb32e82bddc7ce224bbd745f5e0868a52635707cf3322820a8",
+  "version": "1.7.0",
+  "date": "2026-12-30",
+  "file": "ALIEF_ELECTRICPRO_Setup_1.7.0.exe",
+  "size": 77671934,
+  "sha256": "573ea2075a3a397682b75006af7f441e01536f0d632f74bb2f88246051ac107b",
   "notes": [
-    "Lighting Arrangement format gambar class: LIST OF SYMBOL, denah + wiring diagram tiap geladak, dasar pasal rules",
-    "Halaman baru 9 Navigation Light: daftar lampu COLREG 1972, pemeriksaan Annex I, gambar A2 dan laporan",
-    "Tampilan program baru: warna cerah, huruf Inter, layar kerja lebih luas",
-    "Laporan lebih cerah dan rapi, dengan tabel pasal rules yang dipakai",
-    "Menu: 9 Navigation Light, 10 Material Take-Off, 11 Gambar DXF, 12 Laporan & Ekspor"
+    "General Arrangement (PDF / DXF) di halaman 1: ukuran utama, ruangan, lighting, navigation light, panjang kabel dan MTO mengacu ke gambar ini",
+    "SLD / Excel tidak wajib: tanpa gambar awal semuanya dihitung otomatis",
+    "Comment kelas / owner diunggah, ditafsirkan dan diterapkan; gambar revisi diberi cloud",
+    "DF beban Continuous selalu 1.00 (total beban proyek lama dapat naik)",
+    "Klik 2x pada pemeriksaan yang gagal menuju inputnya, dengan usulan perbaikan otomatis",
+    "Logo pada kop gambar DXF sesuai logo Alief yang sebenarnya"
   ],
   "min_version": "",
-  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.6.0/ALIEF_ELECTRICPRO_Setup_1.6.0.exe",
+  "url": "https://github.com/aliefen/alief-electricpro-update/releases/download/v1.7.0/ALIEF_ELECTRICPRO_Setup_1.7.0.exe",
   "issuer": "PT. Alief Energy Utama",
-  "signature": "oKXGzx4/3FBCeg+ILHb8pHvqIMVFKrTzOp3SkK6XDibqM2wK4SxgVFhqfNYSLqm4EqF8KawOpkKi7ToWI+0JCw=="
+  "signature": "u0G+F74AB7yuGLXLkko+cbCkwPAS+NLgk3tkiozYsA3n6uxTHzXzm498M+oc2pweWOwMVuXdLUWYKggrWTnUCA=="
 }
